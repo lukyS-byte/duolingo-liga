@@ -1999,6 +1999,31 @@
           "totalXp": 5705
         }
       ]
+    },
+    {
+      "at": "2026-12-09T02:05:59+00:00",
+      "players": [
+        {
+          "username": "001630.86AVSAOL",
+          "totalXp": 3714
+        },
+        {
+          "username": "DITAKADLEC1",
+          "totalXp": 8993
+        },
+        {
+          "username": "NATLIESCHN",
+          "totalXp": 6708
+        },
+        {
+          "username": "KRASKA235",
+          "totalXp": 4206
+        },
+        {
+          "username": "001827.716R1RVU",
+          "totalXp": 5735
+        }
+      ]
     }
   ]
 }
